@@ -4525,5 +4525,59 @@ window.ARTICLES = [
     "url": "https://ycn3zdw6f1p7.feishu.cn/wiki/Ii0dw6rBCi6Efvk1j6gcqcrhnTc",
     "images": 0,
     "theme": "AI 技术与 Agent"
+  },
+  {
+    "title": "腾讯研究院AI速递 20261130",
+    "fullTitle": "腾讯研究院AI速递 20261130（2026 年 11 月 30 日）",
+    "date": "2026 年 11 月 30 日",
+    "month": "2026 年 11 月",
+    "url": "https://ycn3zdw6f1p7.feishu.cn/wiki/HRPJwpmNriStGSk17OCcirTwnNe",
+    "images": 0,
+    "theme": "AI 技术与 Agent"
+  },
+  {
+    "title": "拥抱黑天鹅",
+    "fullTitle": "拥抱黑天鹅（2026 年 12 月 1 日）",
+    "date": "2026 年 12 月 1 日",
+    "month": "2026 年 12 月",
+    "url": "https://ycn3zdw6f1p7.feishu.cn/wiki/OPG1wOeBNi5naPkCE2gcc1dWnme",
+    "images": 0,
+    "theme": "趋势观察"
+  },
+  {
+    "title": "聚焦人工智能时代的人文社会科学创新发展“人文社会科学的AI行动”专题论坛在中山大学深圳校区举办",
+    "fullTitle": "聚焦人工智能时代的人文社会科学创新发展“人文社会科学的AI行动”专题论坛在中山大学深圳校区举办（2026 年 12 月 1 日）",
+    "date": "2026 年 12 月 1 日",
+    "month": "2026 年 12 月",
+    "url": "https://ycn3zdw6f1p7.feishu.cn/wiki/U86IwhJRPipppLkSGi5cUNXHnKc",
+    "images": 0,
+    "theme": "AI 治理与社会"
+  },
+  {
+    "title": "腾讯研究院AI速递 20261201",
+    "fullTitle": "腾讯研究院AI速递 20261201（2026 年 12 月 1 日）",
+    "date": "2026 年 12 月 1 日",
+    "month": "2026 年 12 月",
+    "url": "https://ycn3zdw6f1p7.feishu.cn/wiki/YP8ZwgdrkiTQehkyKGrcsEcVnsc",
+    "images": 0,
+    "theme": "AI 技术与 Agent"
+  },
+  {
+    "title": "相比人工智能，我们的智能从何而来",
+    "fullTitle": "相比人工智能，我们的智能从何而来（2026 年 12 月 2 日）",
+    "date": "2026 年 12 月 2 日",
+    "month": "2026 年 12 月",
+    "url": "https://ycn3zdw6f1p7.feishu.cn/wiki/YMTgweVy5iUCKSkIw5HcoXPgnbd",
+    "images": 0,
+    "theme": "趋势观察"
+  },
+  {
+    "title": "腾讯研究院AI速递 20261202",
+    "fullTitle": "腾讯研究院AI速递 20261202（2026 年 12 月 2 日）",
+    "date": "2026 年 12 月 2 日",
+    "month": "2026 年 12 月",
+    "url": "https://ycn3zdw6f1p7.feishu.cn/wiki/UQ3DwJuR4iDufUkJ4Onck8iWnDg",
+    "images": 0,
+    "theme": "AI 技术与 Agent"
   }
 ];
